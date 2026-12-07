@@ -58,6 +58,18 @@ body {
   font-weight: 600;
 }
 
+.link {
+  align-self: center;
+  margin-top: 16px;
+  font-size: 20px;
+  color: #0969da;
+  text-decoration: none;
+}
+
+.link:active {
+  text-decoration: underline;
+}
+
 .stats {
   display: flex;
   justify-content: space-between;
